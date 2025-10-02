@@ -1,0 +1,1 @@
+console.log(breakFast.push(...food))
